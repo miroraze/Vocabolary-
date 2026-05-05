@@ -1,0 +1,2 @@
+# Vocabolary-
+Lüğət
